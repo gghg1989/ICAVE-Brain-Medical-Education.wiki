@@ -1,1 +1,1 @@
-Home page
+Welcome to the ICAVE-Brain-Medical-Education wiki!
