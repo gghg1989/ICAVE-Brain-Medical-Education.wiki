@@ -1,4 +1,4 @@
-## Setup Development Environment
+## I. Setup Development Environment
 ### Download and install Unity with the proper version
 Unity version must be no lower than 2017.0f3 up to Unity 2017.4.1
 ### Install Real3D plugin for Unity
@@ -10,7 +10,7 @@ git clone https://github.com/gghg1989/ICAVE-Brain-Medical-Education.git
 ### Open project
 Open project by select the cloned folder in unity, which will automatically generate metadata for your project files.
 
-## Version Control
+## II. Version Control
 ### Before you open your project or edit anything
 Before you open your project or edit anything, please pull the latest version from git remote.
 If you don't do this step, it may lead to fatal merge conflicts
@@ -35,5 +35,5 @@ git push
 ### Branching
 You can create your own branch or fork the repository if needed
 
-## Integration
+## III. Integration
 If you want to merge your branched or forked code to master branch or original repo, please send a pull request.
